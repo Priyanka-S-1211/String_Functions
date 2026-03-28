@@ -1,0 +1,29 @@
+#main{
+    border:  solid 2px black;
+    width: 540px;
+    padding: 20px;
+    border-radius: 20px;
+}
+#subMain{
+    display: flex;
+    gap: 20px;
+}
+.par{
+    border: solid 2px black;
+    border-radius: 5px;
+    width: 250px;
+    padding: 4px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#str{
+    width: 420px;
+    padding: 5px;
+    border-radius: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#Go{
+    width: 100px;
+     padding: 5px;
+     border-radius: 5px;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
